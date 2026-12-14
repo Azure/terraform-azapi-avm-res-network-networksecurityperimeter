@@ -10,7 +10,7 @@ data "azapi_resource_list" "role_definitions" {
 
 module "avm" {
   source   = "Azure/avm-utl-interfaces/azure"
-  version  = "0.10.0"
+  version  = "0.10.1"
   for_each = local.extension_scopes
 
   enable_telemetry                          = false

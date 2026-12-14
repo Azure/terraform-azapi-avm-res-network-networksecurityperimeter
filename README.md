@@ -810,7 +810,7 @@ The following Modules are called:
 
 Source: Azure/avm-utl-interfaces/azure
 
-Version: 0.10.0
+Version: 0.10.1
 
 ### <a name="module_nsp_access_rule"></a> [nsp\_access\_rule](#module\_nsp\_access\_rule)
 
